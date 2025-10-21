@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"ck2\startup_stm32f103xb.o"
+"ck2\main.o"
+"ck2\gpio.o"
+"ck2\usart.o"
+"ck2\stm32f1xx_it.o"
+"ck2\stm32f1xx_hal_msp.o"
+"ck2\stm32f1xx_hal_gpio_ex.o"
+"ck2\stm32f1xx_hal_tim.o"
+"ck2\stm32f1xx_hal_tim_ex.o"
+"ck2\stm32f1xx_hal_uart.o"
+"ck2\stm32f1xx_hal.o"
+"ck2\stm32f1xx_hal_rcc.o"
+"ck2\stm32f1xx_hal_rcc_ex.o"
+"ck2\stm32f1xx_hal_gpio.o"
+"ck2\stm32f1xx_hal_dma.o"
+"ck2\stm32f1xx_hal_cortex.o"
+"ck2\stm32f1xx_hal_pwr.o"
+"ck2\stm32f1xx_hal_flash.o"
+"ck2\stm32f1xx_hal_flash_ex.o"
+"ck2\stm32f1xx_hal_exti.o"
+"ck2\system_stm32f1xx.o"
+--strict --scatter "ck2\ck2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ck2.map" -o ck2\ck2.axf
